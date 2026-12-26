@@ -238,3 +238,7 @@
 - [ERP 導入評估：選系統之前，先檢查這六件事](https://erp-king.com/res/tools/assess)
 - [ERP 實用工具：依目前階段，找到該先看的資料](https://erp-king.com/res/tools)
 - [免費表單範本：常用業務表單該有哪些欄位](https://erp-king.com/res/tools/templates)
+
+## 新增 ERP 選型與價格深度比較專文
+- [2027 台灣 ERP 系統推薦比較表：5 種廠商類型與主流品牌挑選指南](https://erp-king.com/res/erp/taiwan-erp-comparison)
+- [2026–2027 雲端 ERP 與客製 ERP 價格比較：買斷制 vs 訂閱制 5 年 TCO 解析](https://erp-king.com/res/erp/erp-pricing-tco-comparison)
