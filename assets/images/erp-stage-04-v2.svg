@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <radialGradient id="bgM" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#122f56"/>
+      <stop offset="100%" stop-color="#071529"/>
+    </radialGradient>
+    <linearGradient id="metalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#274c77"/>
+      <stop offset="100%" stop-color="#0d223f"/>
+    </linearGradient>
+    <linearGradient id="cncGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="gM" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#bgM)"/>
+  <!-- Factory Floor Platform -->
+  <polygon points="480,195 850,350 480,492 110,350" fill="#0b1f3a" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2"/>
+  <!-- CNC Precision Machining Center (Center-Left) -->
+  <g>
+    <!-- Machine Body -->
+    <polygon points="365,112 560,192 425,258 230,178" fill="#1e426c" stroke="#67e8f9" stroke-width="2"/>
+    <polygon points="230,178 425,258 425,408 230,328" fill="url(#metalGrad)" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.8"/>
+    <polygon points="560,192 425,258 425,408 560,342" fill="#10294a" stroke="#67e8f9" stroke-opacity="0.55" stroke-width="1.8"/>
+    <!-- Illuminated Machining Chamber Window -->
+    <polygon points="258,214 398,272 398,358 258,300" fill="#061324" stroke="#5eead4" stroke-width="2.2"/>
+    <!-- CNC Spindle & Workpiece inside chamber -->
+    <rect x="316" y="246" width="24" height="44" rx="4" fill="#64748b" stroke="#bae6fd" stroke-width="1.4"/>
+    <polygon points="322,290 334,290 328,312" fill="#5eead4" filter="url(#gM)"/>
+    <polygon points="292,312 364,312 376,332 280,332" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.4"/>
+    <circle cx="328" cy="312" r="8" fill="#5eead4" fill-opacity="0.85" filter="url(#gM)"/>
+    <!-- Control Console Panel on Side -->
+    <polygon points="452,258 532,218 532,292 452,332" fill="#08182e" stroke="#38bdf8" stroke-width="1.8"/>
+    <line x1="468" y1="274" x2="516" y2="250" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/>
+    <line x1="468" y1="292" x2="504" y2="274" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="514" cy="286" r="5" fill="#2dd4bf"/>
+    <!-- Status Beacon on top of CNC -->
+    <rect x="462" y="118" width="12" height="32" rx="6" fill="#2dd4bf" filter="url(#gM)"/>
+  </g>
+  <!-- Industrial Robotic Arm (Right) -->
+  <g>
+    <!-- Base pedestal -->
+    <ellipse cx="695" cy="368" rx="56" ry="26" fill="#143359" stroke="#5eead4" stroke-width="2"/>
+    <rect x="668" y="316" width="54" height="52" rx="10" fill="#1e426c" stroke="#67e8f9" stroke-width="1.8"/>
+    <!-- Lower Arm -->
+    <path d="M695 322 L642 232" stroke="#38bdf8" stroke-width="18" stroke-linecap="round"/>
+    <path d="M695 322 L642 232" stroke="#0f294a" stroke-width="10" stroke-linecap="round"/>
+    <!-- Upper Arm -->
+    <path d="M642 232 L566 254" stroke="#5eead4" stroke-width="14" stroke-linecap="round"/>
+    <path d="M642 232 L566 254" stroke="#143359" stroke-width="7" stroke-linecap="round"/>
+    <!-- Joints -->
+    <circle cx="695" cy="322" r="14" fill="#0b1f3a" stroke="#5eead4" stroke-width="3"/>
+    <circle cx="642" cy="232" r="14" fill="#0b1f3a" stroke="#5eead4" stroke-width="3" filter="url(#gM)"/>
+    <circle cx="566" cy="254" r="10" fill="#5eead4"/>
+  </g>
+  <!-- Conveyor & Finished Parts Output -->
+  <polygon points="555,365 795,255 835,274 595,384" fill="#0f2b4e" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.6"/>
+  <path d="M582 372 L808 268" stroke="url(#cncGlow)" stroke-width="3" stroke-dasharray="10 8" filter="url(#gM)"/>
+  <!-- Floating BOM / Production Status Card (Top Right) -->
+  <g>
+    <rect x="640" y="76" width="212" height="106" rx="14" fill="#0d2544" fill-opacity="0.86" stroke="#5eead4" stroke-opacity="0.7" stroke-width="1.8"/>
+    <rect x="664" y="100" width="84" height="10" rx="5" fill="#5eead4"/>
+    <rect x="664" y="124" width="160" height="8" rx="4" fill="#38bdf8" fill-opacity="0.65"/>
+    <rect x="664" y="144" width="124" height="8" rx="4" fill="#38bdf8" fill-opacity="0.4"/>
+    <circle cx="818" cy="105" r="9" fill="#10b981"/>
+  </g>
+</svg>

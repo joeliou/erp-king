@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <radialGradient id="bgF" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#113052"/>
+      <stop offset="100%" stop-color="#071529"/>
+    </radialGradient>
+    <linearGradient id="goldGrain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="ecoTeal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="gF" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#bgF)"/>
+  <!-- Curved Terraced Rice Field Lines (Background) -->
+  <path d="M0 390 Q240 320 480 370 T960 350 L960 540 L0 540 Z" fill="#0b223d"/>
+  <path d="M0 435 Q280 375 560 420 T960 400 L960 540 L0 540 Z" fill="#091b31"/>
+  <path d="M60 390 Q280 336 520 378 T920 358" fill="none" stroke="#34d399" stroke-opacity="0.45" stroke-width="2.5"/>
+  <!-- Left: Stylized Taiwanese Farmer with Conical Hat & Golden Rice Sheaf -->
+  <g transform="translate(230, 145)">
+    <!-- Soft luminous aura behind farmer -->
+    <circle cx="80" cy="140" r="118" fill="#34d399" fill-opacity="0.09" stroke="#34d399" stroke-opacity="0.35" stroke-width="1.8"/>
+    <!-- Conical Straw Hat (斗笠) -->
+    <polygon points="80,26 154,78 6,78" fill="url(#goldGrain)" stroke="#fef3c7" stroke-width="2"/>
+    <ellipse cx="80" cy="78" rx="74" ry="11" fill="#d97706"/>
+    <!-- Head -->
+    <circle cx="80" cy="100" r="24" fill="#cbd5e1"/>
+    <!-- Torso / Shirt -->
+    <path d="M32 238 C32 162, 52 134, 80 134 C108 134, 128 162, 128 238 Z" fill="#1e4976" stroke="#67e8f9" stroke-width="2"/>
+    <!-- Farmer holding golden rice stalks -->
+    <g transform="translate(112, 118)" stroke="url(#goldGrain)" stroke-width="3.5" stroke-linecap="round" fill="none">
+      <path d="M18 118 Q28 62 56 12"/>
+      <path d="M12 118 Q18 66 36 18"/>
+      <path d="M24 118 Q42 74 72 32"/>
+      <ellipse cx="52" cy="24" rx="6" ry="3" fill="#fde68a"/>
+      <ellipse cx="44" cy="40" rx="6" ry="3" fill="#fde68a"/>
+      <ellipse cx="64" cy="44" rx="6" ry="3" fill="#fde68a"/>
+      <ellipse cx="34" cy="30" rx="6" ry="3" fill="#fde68a"/>
+    </g>
+  </g>
+  <!-- Connecting Smart Agriculture Data Stream -->
+  <path d="M398 286 C468 250, 502 250, 562 280" fill="none" stroke="url(#ecoTeal)" stroke-width="4" stroke-dasharray="9 6" filter="url(#gF)"/>
+  <!-- Right: Grain Silo & Digital Weighbridge Platform -->
+  <g>
+    <!-- Grain Silo -->
+    <path d="M582,190 A48,20 0 0,1 678,190 L678,332 A48,20 0 0,1 582,332 Z" fill="#13335a" stroke="#6ee7b7" stroke-width="1.8"/>
+    <path d="M582,190 Q630,136 678,190" fill="#1b4573" stroke="#6ee7b7" stroke-width="1.8"/>
+    <!-- Digital Weighbridge Platform -->
+    <polygon points="745,278 885,334 785,382 645,326" fill="#163b63" stroke="#34d399" stroke-width="2"/>
+    <polygon points="645,326 785,382 785,402 645,346" fill="#091a30"/>
+    <polygon points="885,334 785,382 785,402 885,354" fill="#0f2948"/>
+    <!-- Digital Scale Readout Panel -->
+    <rect x="720" y="138" width="150" height="86" rx="14" fill="#0d2544" fill-opacity="0.9" stroke="#fde68a" stroke-opacity="0.8" stroke-width="2"/>
+    <rect x="742" y="160" width="76" height="12" rx="6" fill="#fde68a"/>
+    <rect x="742" y="184" width="106" height="8" rx="4" fill="#34d399" fill-opacity="0.75"/>
+    <rect x="742" y="200" width="80" height="8" rx="4" fill="#38bdf8" fill-opacity="0.5"/>
+    <line x1="795" y1="224" x2="795" y2="296" stroke="#34d399" stroke-width="2" stroke-dasharray="5 5"/>
+  </g>
+</svg>

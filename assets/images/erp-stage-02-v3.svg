@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <radialGradient id="bgP" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#112d52"/>
+      <stop offset="100%" stop-color="#071529"/>
+    </radialGradient>
+    <linearGradient id="tealFlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <filter id="gP" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#bgP)"/>
+  <!-- Subtle perspective grid -->
+  <g stroke="#38bdf8" stroke-opacity="0.08" stroke-width="1">
+    <line x1="80" y1="450" x2="880" y2="450"/>
+    <line x1="140" y1="390" x2="820" y2="390"/>
+    <line x1="200" y1="330" x2="760" y2="330"/>
+  </g>
+  <!-- Left: 3 Supplier Quotation Cards (詢價比價) -->
+  <g>
+    <rect x="82" y="106" width="196" height="92" rx="14" fill="#0f294a" fill-opacity="0.9" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.8"/>
+    <rect x="104" y="128" width="68" height="10" rx="5" fill="#38bdf8" fill-opacity="0.8"/>
+    <rect x="104" y="150" width="128" height="8" rx="4" fill="#94a3b8" fill-opacity="0.4"/>
+    <rect x="104" y="168" width="92" height="8" rx="4" fill="#94a3b8" fill-opacity="0.3"/>
+
+    <rect x="82" y="224" width="196" height="92" rx="14" fill="#13355c" fill-opacity="0.95" stroke="#2dd4bf" stroke-width="2.4" filter="url(#gP)"/>
+    <rect x="104" y="246" width="84" height="10" rx="5" fill="#5eead4"/>
+    <rect x="104" y="268" width="136" height="8" rx="4" fill="#bae6fd" fill-opacity="0.65"/>
+    <rect x="104" y="286" width="104" height="8" rx="4" fill="#5eead4" fill-opacity="0.5"/>
+    <circle cx="250" cy="252" r="14" fill="#14b8a6"/>
+    <polyline points="243,252 248,257 258,246" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="82" y="342" width="196" height="92" rx="14" fill="#0f294a" fill-opacity="0.9" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.8"/>
+    <rect x="104" y="364" width="60" height="10" rx="5" fill="#38bdf8" fill-opacity="0.65"/>
+    <rect x="104" y="386" width="120" height="8" rx="4" fill="#94a3b8" fill-opacity="0.35"/>
+    <rect x="104" y="404" width="86" height="8" rx="4" fill="#94a3b8" fill-opacity="0.25"/>
+  </g>
+  <!-- Converging Optical Lines from Suppliers to Central Purchase Order -->
+  <path d="M278 152 C340 152, 340 245, 392 245" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <path d="M278 270 L392 270" fill="none" stroke="url(#tealFlow)" stroke-width="4" filter="url(#gP)"/>
+  <path d="M278 388 C340 388, 340 295, 392 295" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <!-- Center: B2B Purchase Order Document with Approval Seal (正式採購單) -->
+  <g>
+    <rect x="392" y="136" width="210" height="268" rx="18" fill="#0f2b4e" stroke="#67e8f9" stroke-width="2.2"/>
+    <rect x="422" y="168" width="96" height="12" rx="6" fill="#e0f2fe" fill-opacity="0.9"/>
+    <rect x="422" y="196" width="150" height="8" rx="4" fill="#38bdf8" fill-opacity="0.55"/>
+    <!-- PO Line Items -->
+    <rect x="422" y="226" width="150" height="24" rx="6" fill="#173b66"/>
+    <rect x="434" y="234" width="72" height="8" rx="4" fill="#7dd3fc"/>
+    <rect x="528" y="234" width="32" height="8" rx="4" fill="#5eead4"/>
+
+    <rect x="422" y="262" width="150" height="24" rx="6" fill="#173b66"/>
+    <rect x="434" y="270" width="84" height="8" rx="4" fill="#7dd3fc"/>
+    <rect x="528" y="270" width="32" height="8" rx="4" fill="#5eead4"/>
+
+    <rect x="422" y="298" width="150" height="24" rx="6" fill="#173b66"/>
+    <rect x="434" y="306" width="64" height="8" rx="4" fill="#7dd3fc"/>
+    <rect x="528" y="306" width="32" height="8" rx="4" fill="#5eead4"/>
+    <!-- Approved Stamp Badge -->
+    <circle cx="554" cy="362" r="24" fill="#0d9488" fill-opacity="0.25" stroke="#5eead4" stroke-width="2.5" filter="url(#gP)"/>
+    <polyline points="543,362 551,370 566,353" fill="none" stroke="#5eead4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Flow to Incoming Material Pallets (進貨入庫) -->
+  <path d="M602 270 L688 270" fill="none" stroke="url(#tealFlow)" stroke-width="4" filter="url(#gP)"/>
+  <polygon points="684,260 704,270 684,280" fill="#5eead4"/>
+  <!-- Right: Incoming Supply Pallets & Inventory Gauge -->
+  <g>
+    <polygon points="790,260 882,302 790,344 698,302" fill="#173d68" stroke="#67e8f9" stroke-width="1.8"/>
+    <polygon points="698,302 790,344 790,388 698,346" fill="#0b1f3a" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <polygon points="882,302 790,344 790,388 882,346" fill="#123055" stroke="#67e8f9" stroke-opacity="0.6"/>
+    <!-- Upper stacked crate -->
+    <polygon points="790,206 854,236 790,266 726,236" fill="#225285" stroke="#5eead4" stroke-width="1.8"/>
+    <polygon points="726,236 790,266 790,304 726,274" fill="#0f294a" stroke="#38bdf8" stroke-opacity="0.6"/>
+    <polygon points="854,236 790,266 790,304 854,274" fill="#18416e" stroke="#5eead4" stroke-opacity="0.7"/>
+    <!-- Replenishment progress ring -->
+    <circle cx="790" cy="140" r="34" fill="none" stroke="#1e3a5f" stroke-width="8"/>
+    <path d="M790 106 A34 34 0 1 1 760 156" fill="none" stroke="#5eead4" stroke-width="8" stroke-linecap="round" filter="url(#gP)"/>
+  </g>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <radialGradient id="bg5" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#112b4f"/>
+      <stop offset="100%" stop-color="#071529"/>
+    </radialGradient>
+    <linearGradient id="cyanGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67e8f9" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="glassTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="glassSideL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a5f" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0b1d36" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="glassSideR" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0f294a" stop-opacity="0.88"/>
+    </linearGradient>
+    <filter id="glow5" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg5)"/>
+  <!-- Subtle isometric grid -->
+  <g stroke="#38bdf8" stroke-opacity="0.09" stroke-width="1">
+    <path d="M120 380 L480 180 L840 380 L480 520 Z" fill="none"/>
+    <path d="M240 420 L600 220 M360 460 L720 260 M240 280 L600 480 M360 220 L720 420"/>
+  </g>
+  <!-- Cold-chain platform base -->
+  <polygon points="480,190 770,320 480,455 190,320" fill="#0d223f" stroke="#22d3ee" stroke-opacity="0.4" stroke-width="2"/>
+  <polygon points="190,320 480,455 480,478 190,342" fill="#08162b"/>
+  <polygon points="770,320 480,455 480,478 770,342" fill="#0c203c"/>
+  <!-- Refrigerated Cold-Chain Container (Left-Center) -->
+  <g>
+    <polygon points="420,165 585,238 450,304 285,230" fill="url(#glassTop)" stroke="#67e8f9" stroke-width="1.8"/>
+    <polygon points="285,230 450,304 450,392 285,318" fill="url(#glassSideL)" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.5"/>
+    <polygon points="585,238 450,304 450,392 585,326" fill="url(#glassSideR)" stroke="#67e8f9" stroke-opacity="0.65" stroke-width="1.5"/>
+    <!-- Ribbed cooling vents -->
+    <g stroke="#67e8f9" stroke-opacity="0.45" stroke-width="2">
+      <line x1="315" y1="262" x2="315" y2="318"/>
+      <line x1="342" y1="274" x2="342" y2="330"/>
+      <line x1="369" y1="286" x2="369" y2="342"/>
+      <line x1="396" y1="298" x2="396" y2="354"/>
+      <line x1="423" y1="310" x2="423" y2="366"/>
+    </g>
+  </g>
+  <!-- Stacked Insulated Food Crates (Right) -->
+  <g>
+    <polygon points="595,295 660,325 595,356 530,325" fill="url(#glassTop)" stroke="#67e8f9" stroke-width="1.5"/>
+    <polygon points="530,325 595,356 595,394 530,364" fill="url(#glassSideL)" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <polygon points="660,325 595,356 595,394 660,364" fill="url(#glassSideR)" stroke="#67e8f9" stroke-opacity="0.6"/>
+    <polygon points="595,250 652,276 595,304 538,276" fill="url(#glassTop)" stroke="#a5f3fc" stroke-width="1.5"/>
+    <polygon points="538,276 595,304 595,338 538,310" fill="url(#glassSideL)" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <polygon points="652,276 595,304 595,338 652,310" fill="url(#glassSideR)" stroke="#67e8f9" stroke-opacity="0.6"/>
+  </g>
+  <!-- Luminous Cold-Chain Halo & Crystalline Snowflake Emblem -->
+  <circle cx="518" cy="148" r="64" fill="#22d3ee" fill-opacity="0.12" stroke="#67e8f9" stroke-opacity="0.55" stroke-width="2" filter="url(#glow5)"/>
+  <g transform="translate(518,148)" stroke="#a5f3fc" stroke-width="3.2" stroke-linecap="round" filter="url(#glow5)">
+    <line x1="0" y1="-36" x2="0" y2="36"/>
+    <line x1="-31" y1="-18" x2="31" y2="18"/>
+    <line x1="-31" y1="18" x2="31" y2="-18"/>
+    <polyline points="-9,-26 0,-18 9,-26" fill="none"/>
+    <polyline points="-9,26 0,18 9,26" fill="none"/>
+    <polyline points="-26,-6 -16,-9 -19,-19" fill="none"/>
+    <polyline points="26,6 16,9 19,19" fill="none"/>
+    <polyline points="-19,19 -16,9 -26,6" fill="none"/>
+    <polyline points="19,-19 16,-9 26,-6" fill="none"/>
+  </g>
+  <!-- Flowing Cold-Chain Optical Streams -->
+  <path d="M450 355 C485 375, 515 365, 535 352" fill="none" stroke="url(#cyanGlow)" stroke-width="3.5" filter="url(#glow5)"/>
+  <path d="M585 280 C645 255, 680 275, 705 305" fill="none" stroke="url(#cyanGlow)" stroke-width="2.5" stroke-dasharray="6 6"/>
+</svg>
