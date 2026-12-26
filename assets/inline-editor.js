@@ -5,6 +5,17 @@
 (function () {
   "use strict";
 
+  // 僅在公司區網（192.168.x.x / 10.x.x.x / 172.16-31.x.x）或本機環境顯示編輯鈕；外部公開網域完全隱藏
+  const host = window.location.hostname || "";
+  const isLanHost =
+    /^192\.168\.\d{1,3}\.\d{1,3}$/.test(host) ||
+    /^10\.\d{1,3}\.\d{1,3}\.\d{1,3}$/.test(host) ||
+    /^172\.(1[6-9]|2\d|3[0-1])\.\d{1,3}\.\d{1,3}$/.test(host) ||
+    host === "127.0.0.1" ||
+    host === "localhost";
+  const forceEdit = new URLSearchParams(window.location.search).get("edit") === "1";
+  if (!isLanHost && !forceEdit) return;
+
   const REPO_OWNER = "joeliou";
   const REPO_NAME = "erp-king";
   const REPO_BRANCH = "main";
