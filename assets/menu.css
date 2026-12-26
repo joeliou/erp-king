@@ -181,7 +181,7 @@ a.mm_link[aria-current=page]::after{content:"目前頁面";flex:none;font-size:1
 .mm_d2 .mm_imgcard>*:not(.mm_thumb){padding:0 16px}
 .mm_d2 .mm_thumb{display:block;aspect-ratio:16/10;background:#E4EAEF;overflow:hidden}
 .mm_d2 .mm_thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.mm_d2 .mm_date{color:#6B7B88;letter-spacing:.06em;margin-top:6px}.mm_d2 .mm_date b{font-size:24px;font-weight:400}.mm_d2 .mm_date small{font-size:12px}
+.mm_d2 .mm_date{color:#4b5c6b;letter-spacing:.06em;margin-top:6px}.mm_d2 .mm_date b{font-size:24px;font-weight:400}.mm_d2 .mm_date small{font-size:12px}
 .mm_d2 .mm_imgcard .mm_link_label{font-size:15.5px;font-weight:700;line-height:1.55;letter-spacing:.03em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .mm_d2 .mm_more{margin-top:auto;align-self:flex-end;font-size:13px;font-weight:500;color:#4A5B68}
 .mm_d2 .mm_more::before{content:"→";display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:#E4EAEF;margin-right:8px;font-size:12px}
@@ -248,9 +248,9 @@ span.mm_sub_tab{cursor:pointer}
  .mm_subbar_in{padding:8px 16px!important;display:block!important;position:relative}
  .mm_sub_home{display:none!important}
  .mm_sub_toggle{display:flex;align-items:center;gap:10px;width:100%;padding:9px 14px;border:1px solid #C9D3DB;border-radius:10px;background:#fff;font:15px system-ui,"Microsoft JhengHei",sans-serif;color:#233E50;cursor:pointer;text-align:left}
- .mm_sub_tlab{font-size:13px;color:#6B7B88;flex:none}
+ .mm_sub_tlab{font-size:13px;color:#4b5c6b;flex:none}
  .mm_sub_toggle b{flex:1;font-weight:800}
- .mm_sub_ar{transition:transform .15s;color:#6B7B88}
+ .mm_sub_ar{transition:transform .15s;color:#4b5c6b}
  .mm_sub_open .mm_sub_ar{transform:rotate(180deg)}
  .mm_sub_row{display:none!important}
  .mm_sub_open .mm_sub_row{display:grid!important;grid-template-columns:1fr 1fr;gap:8px!important;overflow:visible!important;padding:10px 0 4px!important;mask-image:none!important;-webkit-mask-image:none!important}
@@ -386,7 +386,7 @@ span.mm_sub_tab{cursor:pointer}
  .mm_side_th img{width:100%;height:100%;object-fit:cover;display:block}
  .mm_side_tx{display:flex;flex-direction:column;gap:3px;min-width:0}
  .mm_side_t{font-size:13.5px;font-weight:700;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
- .mm_side_d{font-size:11.5px;color:#6B7B88}
+ .mm_side_d{font-size:11.5px;color:#4b5c6b}
 }
 /* 大分類的「查看總覽 →」放在名稱右邊同一行 */
 @media(min-width:901px){
