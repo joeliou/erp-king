@@ -38,7 +38,7 @@ function sv(k,c){return '<svg viewBox="0 0 24 24" aria-hidden="true"'+(c?' class
 function build(){
  var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
  var w=document.createElement('div');w.className='qkf';
- w.innerHTML='<div class="qkf-dim"></div><div class="qkf-m" role="menu"><div class="qkf-tels qkf-g"><div class="qkf-h">選一個據點，點了直接撥號</div>'
+ w.innerHTML='<div class="qkf-dim"></div><div class="qkf-m" role="region" aria-label="快速聯絡方式"><div class="qkf-tels qkf-g"><div class="qkf-h">選一個據點，點了直接撥號</div>'
  +list.map(function(o){return '<a href="tel:'+o.t+'" data-k="'+o.k+'"><span class="qkf-c">'+o.c+'</span><span class="qkf-n">'+o.n+'</span>'+(o.k===near?'<span class="qkf-tag">離你最近</span>':'')+'</a>'}).join('')
  +'</div><button type="button" class="qkf-g qkf-t">'+sv('tel')+'打電話'+sv('chev','qkf-arr')+'</button>'
  +'<a class="qkf-g qkf-f" href="/consult">'+sv('form')+'預約免費諮詢</a>'

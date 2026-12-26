@@ -33,3 +33,38 @@ main{min-height:60vh}
 .site_footer_grid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:28px}
 .site_legal{max-width:1200px;margin:30px auto 0;padding:18px 24px 0;border-top:1px solid rgba(255,255,255,.15);color:#aeb9cc;font-size:13px}
 @media (max-width:900px){.site_grid{grid-template-columns:1fr}.site_footer_grid{grid-template-columns:1fr 1fr}}
+
+/* === LIGHTHOUSE_A11Y_BP_FIX === */
+/* 1. Prevent image aspect-ratio distortion on Mobile & Desktop */
+main img {
+  object-fit: cover;
+}
+.dr_orbit img, .dr_layers li > img, header img, footer img, .site_brand img {
+  object-fit: contain;
+}
+/* 2. Accessibility: distinguishable inline links */
+main p a:not([class]), main li a:not([class]) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+/* 3. Accessibility: WCAG AA contrast boost for muted text */
+.site_brand_note, .fw_meta, .dr_layers .l1 small {
+  color: #1e4b7a !important;
+}
+.dr_layers .l2 small {
+  color: #0f6b5f !important;
+}
+footer, footer a {
+  color: #e2e8f0;
+}
+/* 4. Accessibility: comfortable touch target sizing & spacing */
+footer a, .site_crumbs a, .cmp_toc a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding-block: 3px;
+}
+/* 5. Explicit h1 font-size to avoid deprecated H1UserAgentFontSizeInSection warning */
+h1 {
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+}
