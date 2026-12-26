@@ -8,7 +8,8 @@
     name="description"
     content="鈞陽系統整合深耕近 30 年、服務超過 5,000 家企業並通過 ISO/IEC 27001 認證。以自家研發 DATAKING ERP 為核心，搭配 AI 天地匯（MCP／WMS／TMS）與雲特助平台，協助台灣與越南企業串聯接單、庫存、生產、電商與財務帳務。"
   />
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="robots" content="noindex, nofollow, noarchive, noai, noimageai" />
+  <meta name="googlebot" content="noindex, nofollow" />
   <link rel="canonical" href="https://erp-king.com/" />
   <link rel="alternate" hreflang="zh-Hant-TW" href="https://erp-king.com/" />
 
@@ -380,13 +381,40 @@
 
         <div class="arch-layout">
           <div class="arch-visual-card">
-            <img
-              src="assets/images/ai-tdh-erp-architecture.jpg"
-              alt="雲特助外層入口、AI 天地匯安全防護中台與 DATAKING ERP 核心資料區之三層架構示意圖"
-              width="1280"
-              height="720"
-              loading="lazy"
-            />
+            <div class="arch-orbit-stage">
+              <div class="dr_orbit" role="img" aria-label="DATAKING ERP 在中心，AI 天地匯像大氣層一樣包住保護，雲特助平台在外圍，各種應用在最外圈繞行">
+                <div class="ring r3">
+                  <div class="spin s2">
+                    <span class="ob" style="left:73.0%;top:10.2%"><i>AI 單據辨識</i></span>
+                    <span class="ob" style="left:96.0%;top:50.0%"><i>AI 語音下單</i></span>
+                    <span class="ob" style="left:73.0%;top:89.8%"><i>阿明師客服</i></span>
+                    <span class="ob" style="left:27.0%;top:89.8%"><i>WEB POS</i></span>
+                    <span class="ob" style="left:4.0%;top:50.0%"><i>電商平台</i></span>
+                    <span class="ob" style="left:27.0%;top:10.2%"><i>LINE 叫貨</i></span>
+                  </div>
+                </div>
+                <div class="ring r2"></div>
+                <div class="ring r1">
+                  <div class="spin s1">
+                    <span class="ob ib" style="left:85.4%;top:14.6%"><i>權限</i></span>
+                    <span class="ob ib" style="left:85.4%;top:85.4%"><i>確認</i></span>
+                    <span class="ob ib" style="left:14.6%;top:85.4%"><i>MCP</i></span>
+                    <span class="ob ib" style="left:14.6%;top:14.6%"><i>稽核</i></span>
+                  </div>
+                </div>
+                <div class="core">
+                  <img src="https://htmllab.trikeys.club/assets/media/home-image-17.webp" alt="DATAKING ERP" width="60" height="50" loading="lazy" />
+                  <b>DataKing</b>
+                  <span class="core-erp">ERP</span>
+                </div>
+                <span class="mas m_yt">
+                  <img src="https://htmllab.trikeys.club/assets/media/home-image-15.webp" alt="雲特助" width="32" height="32" loading="lazy" />
+                </span>
+                <span class="mas m_td">
+                  <img src="https://htmllab.trikeys.club/assets/media/home-image-16.webp" alt="AI 天地匯" width="32" height="32" loading="lazy" />
+                </span>
+              </div>
+            </div>
             <div class="arch-caption">
               三層權限隔離設計：對外接單與 AI 自動化皆經過「AI 天地匯」權限查核、MCP 協議與人工複核，確保 DATAKING ERP 帳料永遠乾淨可稽核。
             </div>
@@ -394,30 +422,45 @@
 
           <div class="layers-stack">
             <div class="layer-card">
-              <div class="layer-meta">
-                <span class="layer-badge">外層｜對外接單入口</span>
-                <span style="font-size:0.82rem;color:#94a3b8;">電商・POS・LINE 商務</span>
+              <div class="layer-head">
+                <img class="layer-icon" src="https://htmllab.trikeys.club/assets/media/home-image-15.webp" alt="雲特助平台" width="52" height="52" loading="lazy" />
+                <div style="flex:1;min-width:0;">
+                  <div class="layer-meta">
+                    <span class="layer-badge">外層｜對外接單入口</span>
+                    <span style="font-size:0.82rem;color:#94a3b8;">電商・POS・LINE 商務</span>
+                  </div>
+                  <h3>雲特助平台</h3>
+                  <p>串接 momo、蝦皮、品牌官網、B2B 經銷訂貨、實體門市 POS 與 LINE 叫貨，自動彙整所有外部訂單與會員資料。</p>
+                </div>
               </div>
-              <h3>雲特助平台</h3>
-              <p>串接 momo、蝦皮、品牌官網、B2B 經銷訂貨、實體門市 POS 與 LINE 叫貨，自動彙整所有外部訂單與會員資料。</p>
             </div>
 
             <div class="layer-card layer-card--guard">
-              <div class="layer-meta">
-                <span class="layer-badge">大氣層｜智慧中台・MCP 守門員</span>
-                <span style="font-size:0.82rem;color:#5eead4;">權限控管・人機確認・稽核軌跡</span>
+              <div class="layer-head">
+                <img class="layer-icon" src="https://htmllab.trikeys.club/assets/media/home-image-16.webp" alt="AI 天地匯" width="52" height="52" loading="lazy" />
+                <div style="flex:1;min-width:0;">
+                  <div class="layer-meta">
+                    <span class="layer-badge">大氣層｜智慧中台・MCP 守門員</span>
+                    <span style="font-size:0.82rem;color:#5eead4;">權限控管・人機確認・稽核軌跡</span>
+                  </div>
+                  <h3>AI 天地匯</h3>
+                  <p>整合 OMS 訂單、WMS 智慧倉儲、TMS 物流配送與主管戰情室。透過 MCP 協議依使用者角色控管 AI 讀取與寫入邊界，確保「AI 幫你跑腿、決定權留在人手上」。</p>
+                </div>
               </div>
-              <h3>AI 天地匯</h3>
-              <p>整合 OMS 訂單、WMS 智慧倉儲、TMS 物流配送與主管戰情室。透過 MCP 協議依使用者角色控管 AI 讀取與寫入邊界，確保「AI 幫你跑腿、決定權留在人手上」。</p>
             </div>
 
             <div class="layer-card">
-              <div class="layer-meta">
-                <span class="layer-badge">核心｜企業安全資料區</span>
-                <span style="font-size:0.82rem;color:#94a3b8;">ISO/IEC 27001 資安標準</span>
+              <div class="layer-head">
+                <img class="layer-icon" src="https://htmllab.trikeys.club/assets/media/home-image-17.webp" alt="DATAKING ERP" width="52" height="52" loading="lazy" />
+                <div style="flex:1;min-width:0;">
+                  <div class="layer-meta">
+                    <span class="layer-badge">核心｜企業安全資料區</span>
+                    <span style="font-size:0.82rem;color:#94a3b8;">ISO/IEC 27001 資安標準</span>
+                  </div>
+                  <h3>DATAKING ERP</h3>
+                  <p>承接確認後的正式單據，嚴謹記錄每一筆庫存成本、生產製令與財務會計傳票，完整保留跨年度稽核軌跡。</p>
+                </div>
               </div>
-              <h3>DATAKING ERP</h3>
-              <p>承接確認後的正式單據，嚴謹記錄每一筆庫存成本、生產製令與財務會計傳票，完整保留跨年度稽核軌跡。</p>
             </div>
           </div>
         </div>
