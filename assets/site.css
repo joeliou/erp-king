@@ -42,10 +42,13 @@ main img {
 .dr_orbit img, .dr_layers li > img, header img, footer img, .site_brand img {
   object-fit: contain;
 }
-/* 2. Accessibility: distinguishable inline links */
-main p a:not([class]), main li a:not([class]) {
+/* 2. Accessibility: distinguishable inline links (keep chapter nav clean) */
+main p a:not([class]), main li:not(.site_nav_card) > a:not([class]) {
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+.fw_chap a {
+  text-decoration: none !important;
 }
 /* 3. Accessibility: WCAG AA/AAA contrast boost across all exact PSI selectors */
 .site_brand_note, .fw_meta, .dr_layers .l1 small,

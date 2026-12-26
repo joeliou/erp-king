@@ -23,7 +23,7 @@
   styleEl.id = "ek-editor-css";
   styleEl.textContent = `
     #ek-fab {
-      position: fixed; left: 18px; bottom: 156px; z-index: 99990;
+      position: fixed; right: 18px; bottom: 84px; z-index: 99990;
       display: inline-flex; align-items: center; gap: 6px; min-height: 44px;
       padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,.22);
       background: #0b1f3a; color: #fff; font: 700 13px/1 "Noto Sans TC", sans-serif;
