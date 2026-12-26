@@ -47,13 +47,31 @@ main p a:not([class]), main li a:not([class]) {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
-/* 3. Accessibility: WCAG AA contrast boost for muted text */
+/* 3. Accessibility: WCAG AA/AAA contrast boost across all exact PSI selectors */
 .site_brand_note, .fw_meta, .dr_layers .l1 small,
-.fw_chap a, .fw_chap b, .fw_kicker, .prog, em.go, .fw_pn small, .crumb_fix a {
+.fw_chap a, .fw_chap b, .fw_kicker, .prog, em.go, .fw_pn small,
+.rel3 .pn a small, .crumb_fix a {
   color: #1b365d !important;
 }
 .fw_chap a.on, .fw_chap a.on b {
   color: #0b1f3a !important;
+}
+.rel3 a.on {
+  background-color: #0f2540 !important;
+  color: #ffffff !important;
+}
+.rel3 a.on b, .rel3 a.on span, .rel3 a.on small {
+  color: #ffffff !important;
+}
+a.fw_card > em, .fw_card em {
+  color: #0f5f56 !important;
+}
+li.mm_cta > a, a.ftB_btn {
+  background-color: #b93c14 !important;
+  color: #ffffff !important;
+}
+li.mm_cta > a:hover, a.ftB_btn:hover {
+  background-color: #9a300f !important;
 }
 .dr_layers .l2 small {
   color: #0f6b5f !important;
