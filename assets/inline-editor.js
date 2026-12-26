@@ -23,9 +23,9 @@
   styleEl.id = "ek-editor-css";
   styleEl.textContent = `
     #ek-fab {
-      position: fixed; left: 18px; bottom: 76px; z-index: 99990;
-      display: inline-flex; align-items: center; gap: 6px;
-      padding: 9px 15px; border-radius: 999px; border: 1px solid rgba(255,255,255,.22);
+      position: fixed; left: 18px; bottom: 96px; z-index: 99990;
+      display: inline-flex; align-items: center; gap: 6px; min-height: 44px;
+      padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,.22);
       background: #0b1f3a; color: #fff; font: 700 13px/1 "Noto Sans TC", sans-serif;
       box-shadow: 0 8px 24px rgba(11,31,58,.32); cursor: pointer;
       transition: transform .18s ease, background .18s ease;

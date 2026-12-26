@@ -266,10 +266,9 @@
   '@media(min-width:901px){figure.fw_quote.qd blockquote p{font-size:16px!important}}';
   document.head.appendChild(st);
   var QM=null;
-  function init(){
-    if(QM===null){QM={};try{var x=new XMLHttpRequest();x.open('GET','/assets/quotes.json?v='+Date.now(),false);x.send();if(x.status===200)QM=JSON.parse(x.responseText)||{};}catch(e){}}
+  function renderQuotes(){
     [].forEach.call(document.querySelectorAll('figure.fw_quote'),function(f){
-      var wb=f.querySelector('figcaption b'),ent=wb&&QM[wb.textContent.trim()];
+      var wb=f.querySelector('figcaption b'),ent=wb&&QM&&QM[wb.textContent.trim()];
       if(ent){if(ent.headline&&!f.getAttribute('data-headline'))f.setAttribute('data-headline',ent.headline);if(ent.url&&!f.getAttribute('data-url'))f.setAttribute('data-url',ent.url);}
       if(f.classList.contains('qd'))return;
       var bq=f.querySelector('blockquote'),cap=f.querySelector('figcaption');if(!bq)return;
@@ -281,8 +280,13 @@
       if(hd){var h=document.createElement('div');h.className='qd_hd';h.textContent=hd;
         var sm=document.createElement('small');sm.textContent='客戶回饋';h.appendChild(sm);f.appendChild(h);f.classList.add('has_hd');}
       f.appendChild(body);f.classList.add('qd');
-      if(url&&cap){var sp=cap.querySelector('span');if(sp){var a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener nofollow';a.textContent=sp.textContent+' ↗';sp.replaceWith(a);}}
+      if(url&&cap){var sp=cap.querySelector('span');if(sp){var a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer nofollow';a.textContent=sp.textContent+' ↗';sp.replaceWith(a);}}
     });
+  }
+  function init(){
+    if(!document.querySelector('figure.fw_quote'))return;
+    if(QM!==null){renderQuotes();return;}
+    fetch('/assets/quotes.json').then(function(r){return r.ok?r.json():{};}).then(function(d){QM=d||{};renderQuotes();}).catch(function(){QM={};renderQuotes();});
   }
   if(document.readyState!=='loading')init();else document.addEventListener('DOMContentLoaded',init);
 })();

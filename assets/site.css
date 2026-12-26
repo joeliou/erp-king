@@ -48,8 +48,12 @@ main p a:not([class]), main li a:not([class]) {
   text-underline-offset: 3px;
 }
 /* 3. Accessibility: WCAG AA contrast boost for muted text */
-.site_brand_note, .fw_meta, .dr_layers .l1 small {
-  color: #1e4b7a !important;
+.site_brand_note, .fw_meta, .dr_layers .l1 small,
+.fw_chap a, .fw_chap b, .fw_kicker, .prog, em.go, .fw_pn small, .crumb_fix a {
+  color: #1b365d !important;
+}
+.fw_chap a.on, .fw_chap a.on b {
+  color: #0b1f3a !important;
 }
 .dr_layers .l2 small {
   color: #0f6b5f !important;
@@ -57,12 +61,20 @@ main p a:not([class]), main li a:not([class]) {
 footer, footer a {
   color: #e2e8f0;
 }
+footer a[href^="mailto:"] {
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+}
 /* 4. Accessibility: comfortable touch target sizing & spacing */
 footer a, .site_crumbs a, .cmp_toc a {
   display: inline-flex;
   align-items: center;
   min-height: 28px;
   padding-block: 3px;
+}
+.qkf-b {
+  min-width: 44px;
+  min-height: 44px;
 }
 /* 5. Explicit h1 font-size to avoid deprecated H1UserAgentFontSizeInSection warning */
 h1 {
