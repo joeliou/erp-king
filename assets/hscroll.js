@@ -646,7 +646,7 @@
 ;(function(){
   if(window.__ctaAll)return;window.__ctaAll=1;
   var st=document.createElement('style');
-  st.textContent='a[data-cta]{white-space:nowrap!important;background:#f37021!important;color:#fff!important;border-color:#f37021!important}a[data-cta]:hover{background:#e2620f!important;border-color:#e2620f!important}';
+  st.textContent='a[data-cta]{white-space:nowrap!important;background:#9a3412!important;color:#fff!important;border-color:#9a3412!important}a[data-cta]:hover{background:#7c2d12!important;border-color:#7c2d12!important}';
   document.head.appendChild(st);
   function run(){
     [].forEach.call(document.querySelectorAll('a[href="/consult"]'),function(a){
@@ -1415,7 +1415,7 @@ document.head.appendChild(s);})();
 
 /* 2026-12-20 麵包屑裡的「預約評估」連結被當成按鈕（a[data-cta] 橘底橘字看不到），麵包屑一律維持文字樣式 */
 (function(){if(document.getElementById('crumb_cta_fix'))return;var s=document.createElement('style');s.id='crumb_cta_fix';
-s.textContent='.crumb_fix a[data-cta]{background:none!important;box-shadow:none!important;border:0!important;padding:0!important;border-radius:0!important;color:#F37021!important;font-weight:inherit!important;min-height:0!important;display:inline!important}nav.site_crumbs a[data-cta]{background:none!important;box-shadow:none!important;border:0!important;padding:0!important;border-radius:0!important;color:inherit!important;font-weight:inherit!important;min-height:0!important;display:inline!important}nav.site_crumbs li.crumb_cur a[data-cta]{color:#F37021!important}';
+s.textContent='.crumb_fix a[data-cta]{background:none!important;box-shadow:none!important;border:0!important;padding:0!important;border-radius:0!important;color:#F37021!important;font-weight:inherit!important;min-height:0!important;display:inline!important}nav.site_crumbs a[data-cta]{background:none!important;box-shadow:none!important;border:0!important;padding:0!important;border-radius:0!important;color:inherit!important;font-weight:inherit!important;min-height:0!important;display:inline!important}nav.site_crumbs li.crumb_cur a[data-cta]{color:#9a3412!important}';
 document.head.appendChild(s);})();
 
 /* 2026-12-20 手機版修正：預約評估頁電話改一欄（不再被截斷）、表單區改上下排 */
