@@ -118,6 +118,12 @@ h1 {
 }
 
 /* A11Y-CONTRAST-BOOST-V2 */
-.site_eyebrow{color:#b84700 !important}
-.site_btn{background:#c2410c !important;color:#fff !important}
-.site_btn:hover{background:#9a3412 !important}
+.site_eyebrow,.fw_eyebrow,.fw_kicker{color:#9a3412 !important}
+.fw_hero_full .fw_eyebrow,.fw_cta_img .fw_eyebrow,.fw_csb .fw_eyebrow{color:#ffd8be !important}
+.rs_hero .crumb_cur,.site_crumbs .crumb_cur{color:#1e293b !important}
+.site_btn{background:#9a3412 !important;color:#fff !important}
+.site_btn:hover{background:#7c2d12 !important}
+.cmp_tag.cmp_c1{background:#dbeafe !important;color:#1e3a8a !important}
+.sw_src b{color:#9a3412 !important}
+.wb_dark h3{color:#7c1d06 !important}
+.wb_2 .wb_big{color:#9a3412 !important}
