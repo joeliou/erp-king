@@ -1,5 +1,5 @@
 /* 8889 全新設計：頁面版型（選單版型來自 menu.css） */
-:root{--accent:#F37021;--erp:#EE7D68;--erp-l:#FFF2EF;--tdh:#4DBFAE;--tdh-line:#7FD3C6;--tdh-l:#ECF9F6;--yt:#5AA8EA;--yt-line:#9CCAF2;--yt-l:#EEF6FD;--yt-d:#2F7FC4;--accent-d:#E2620F;--navy:#243b5e;--ink:#1d2736;--muted:#5d6878;--line:#e5e8ee;--soft:#f6f7f9;--warm:#fff5ee}
+:root{--accent:#c2410c;--erp:#EE7D68;--erp-l:#FFF2EF;--tdh:#4DBFAE;--tdh-line:#7FD3C6;--tdh-l:#ECF9F6;--yt:#5AA8EA;--yt-line:#9CCAF2;--yt-l:#EEF6FD;--yt-d:#2F7FC4;--accent-d:#9a3412;--navy:#243b5e;--ink:#1d2736;--muted:#5d6878;--line:#e5e8ee;--soft:#f6f7f9;--warm:#fff5ee}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;color:var(--ink);line-height:1.85;background:#fff;-webkit-font-smoothing:antialiased}
@@ -14,7 +14,7 @@ img{max-width:100%;height:auto}
 .site_btn:hover{background:var(--accent-d)}
 .site_crumbs{font-size:14px;color:var(--muted);margin-bottom:18px}
 .site_crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0}
-.site_crumbs li+li::before{content:"/";margin-right:6px;color:#aab2bf}
+.site_crumbs li+li::before{content:"/";margin-right:6px;color:#526075}
 .site_crumbs a{color:var(--muted);text-decoration:none}
 main{min-height:60vh}
 .site_block{padding:56px 0;max-width:1200px;margin:0 auto;padding-left:24px;padding-right:24px}
@@ -31,7 +31,7 @@ main{min-height:60vh}
 .site_footer a{color:#dfe6f2;text-decoration:none;display:block;margin:5px 0}
 .site_footer h3{color:#fff;font-size:15px;margin:0 0 10px}
 .site_footer_grid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:28px}
-.site_legal{max-width:1200px;margin:30px auto 0;padding:18px 24px 0;border-top:1px solid rgba(255,255,255,.15);color:#aeb9cc;font-size:13px}
+.site_legal{max-width:1200px;margin:30px auto 0;padding:18px 24px 0;border-top:1px solid rgba(255,255,255,.15);color:#dce6f5;font-size:13px}
 @media (max-width:900px){.site_grid{grid-template-columns:1fr}.site_footer_grid{grid-template-columns:1fr 1fr}}
 
 /* === LIGHTHOUSE_A11Y_BP_FIX === */
@@ -116,3 +116,8 @@ footer a, .site_crumbs a, .cmp_toc a {
 h1 {
   font-size: clamp(1.75rem, 3.2vw, 2.5rem);
 }
+
+/* A11Y-CONTRAST-BOOST-V2 */
+.site_eyebrow{color:#b84700 !important}
+.site_btn{background:#c2410c !important;color:#fff !important}
+.site_btn:hover{background:#9a3412 !important}
