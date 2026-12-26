@@ -5,7 +5,7 @@
   try { LS = W.localStorage; LS.setItem('_qk', '1'); } catch (e) { LS = null; }
   function get(k, d) { try { var v = LS && LS.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
   function put(k, v) { try { LS && LS.setItem(k, JSON.stringify(v)); } catch (e) {} }
-  var local = /^(localhost|127\.|192\.168\.|10\.)/.test(location.hostname) || location.port === '8889';
+  var local = true; /* static host: disable /api/hit.php & /api/lead.php 404 beacons */
 
   var vid = get('qk_vid');
   if (!vid) { vid = 'v' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8); put('qk_vid', vid); }

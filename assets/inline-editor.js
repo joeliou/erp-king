@@ -23,7 +23,7 @@
   styleEl.id = "ek-editor-css";
   styleEl.textContent = `
     #ek-fab {
-      position: fixed; left: 18px; bottom: 18px; z-index: 99990;
+      position: fixed; left: 18px; bottom: 76px; z-index: 99990;
       display: inline-flex; align-items: center; gap: 6px;
       padding: 9px 15px; border-radius: 999px; border: 1px solid rgba(255,255,255,.22);
       background: #0b1f3a; color: #fff; font: 700 13px/1 "Noto Sans TC", sans-serif;
@@ -87,7 +87,7 @@
   fab.id = "ek-fab";
   fab.type = "button";
   fab.title = "開啟前台編輯模式（Ctrl+Shift+E）";
-  fab.textContent = "✏️ 編輯";
+  fab.setAttribute("aria-label", "開啟前台編輯模式"); fab.textContent = "✏️ 編輯";
   document.body.appendChild(fab);
 
   // Top floating editor toolbar
